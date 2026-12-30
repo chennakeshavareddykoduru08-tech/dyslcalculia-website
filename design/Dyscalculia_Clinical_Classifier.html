@@ -1,0 +1,802 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dyscalculia Clinical Classifier — NumeraDx</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1ee73aa94c43bcd3===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#14422D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2D5A43',
+        'light-on-primary-container': '#9FCFB2',
+        'light-secondary': '#A04028',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE8769',
+        'light-on-secondary-container': '#74200A',
+        'light-tertiary': '#5B2D2F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#764345',
+        'light-on-tertiary-container': '#F8B3B5',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9F6',
+        'light-on-background': '#1A1C1A',
+        'light-surface': '#FAF9F6',
+        'light-surface-dim': '#DBDAD7',
+        'light-surface-bright': '#FAF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F0',
+        'light-surface-container': '#EFEEEB',
+        'light-surface-container-high': '#E9E8E5',
+        'light-surface-container-highest': '#E3E2DF',
+        'light-on-surface': '#1A1C1A',
+        'light-surface-variant': '#DDE5DD',
+        'light-on-surface-variant': '#414943',
+        'light-outline': '#717973',
+        'light-outline-variant': '#C0C9C1',
+        'light-inverse-surface': '#2F312F',
+        'light-inverse-on-surface': '#F2F1EE',
+        'light-inverse-primary': '#A1D1B4',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#A1D1B4',
+        'dark-on-primary': '#063824',
+        'dark-primary-container': '#2D5A43',
+        'dark-on-primary-container': '#9FCFB2',
+        'dark-secondary': '#FFB4A2',
+        'dark-on-secondary': '#611201',
+        'dark-secondary-container': '#832B15',
+        'dark-on-secondary-container': '#FFA088',
+        'dark-tertiary': '#FAB5B6',
+        'dark-on-tertiary': '#4F2325',
+        'dark-tertiary-container': '#764345',
+        'dark-on-tertiary-container': '#F8B3B5',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121412',
+        'dark-on-background': '#E3E2DF',
+        'dark-surface': '#121412',
+        'dark-surface-dim': '#121412',
+        'dark-surface-bright': '#383938',
+        'dark-surface-container-lowest': '#0D0F0D',
+        'dark-surface-container-low': '#1A1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#292A29',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E3E2DF',
+        'dark-surface-variant': '#414943',
+        'dark-on-surface-variant': '#C0C9C1',
+        'dark-outline': '#8B938C',
+        'dark-outline-variant': '#414943',
+        'dark-inverse-surface': '#E3E2DF',
+        'dark-inverse-on-surface': '#2F312F',
+        'dark-inverse-primary': '#3A674F',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Outfit"', 'sans-serif'],
+        'headline': ['"Outfit"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    input[type="range"] {
+      accent-color: #14422D;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-light-surface text-light-on-surface font-body flex flex-col">
+
+  <!-- Shared App Shell Header -->
+  <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+    <div class="max-w-[1320px] mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-lg">
+      <div class="flex items-center gap-gutter-md">
+        <div class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">calculate</span>
+        </div>
+        <div>
+          <span class="font-headline text-title-lg text-light-on-surface block leading-none" data-design-text-token="title-lg">NumeraDx</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Pediatric Dyscalculia Classifier</span>
+        </div>
+      </div>
+
+      <nav aria-label="Primary navigation" class="flex items-center gap-gutter-sm">
+        <a href="../screening-test/ScreeningTest.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change whitespace-nowrap">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">quiz</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Screening Test</span>
+        </a>
+        <a href="../clinical-classifier/ClinicalClassifier.html" aria-current="page" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded bg-light-primary text-light-on-primary transition-colors duration-state-change whitespace-nowrap">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">tune</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Classifier Workbench</span>
+        </a>
+        <a href="../clinical-report/ClinicalReport.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change whitespace-nowrap">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">description</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Clinical Report</span>
+        </a>
+      </nav>
+
+      <div class="hidden md:flex items-center gap-gutter-xs px-3 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant">
+        <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">science</span>
+        <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">4-Parameter Clinical Engine</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 w-full max-w-[1320px] mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-lg">
+
+    <!-- Top Intro & Cohort Sample Bar -->
+    <section class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-md">
+      <div class="max-w-prose">
+        <h1 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+          Dyscalculia Risk Classification Workbench
+        </h1>
+        <p class="font-body text-body-md text-light-on-surface-variant mt-1 text-pretty" data-design-text-token="body-md">
+          Enter normalized cognitive parameters or raw task metrics alongside Number Sense and Number Recognition scores to stratify pediatric dyscalculia risk.
+        </p>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-gutter-sm">
+        <span class="font-label text-label-md text-light-on-surface-variant mr-1" data-design-text-token="label-md">Load Cohort Sample:</span>
+        <button type="button" data-preset="sub-001" class="preset-btn px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest hover:border-light-primary text-light-on-surface transition-colors duration-state-change">
+          <span class="font-mono text-mono-sm" data-design-text-token="mono-sm">sub-001 (Low)</span>
+        </button>
+        <button type="button" data-preset="sub-014" class="preset-btn px-3 py-1.5 rounded border border-light-primary bg-light-surface-variant text-light-on-surface transition-colors duration-state-change">
+          <span class="font-mono text-mono-sm" data-design-text-token="mono-sm">sub-014 (Borderline)</span>
+        </button>
+        <button type="button" data-preset="sub-027" class="preset-btn px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest hover:border-light-primary text-light-on-surface transition-colors duration-state-change">
+          <span class="font-mono text-mono-sm" data-design-text-token="mono-sm">sub-027 (High)</span>
+        </button>
+        <button type="button" id="reset-btn" class="inline-flex items-center gap-1 px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-low hover:bg-light-surface-container text-light-on-surface-variant transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">restart_alt</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Reset</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 12-Column Workbench Grid (7 cols input, 5 cols live summary) -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+      <!-- Left 7 Columns: Child Metadata, 4 Core Parameters, Number Sense & Recognition -->
+      <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+
+        <!-- Child & Session Metadata Card -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-md">
+            <div>
+              <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Child &amp; Assessment Details</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Demographic metadata included in the generated clinical report</p>
+            </div>
+            <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">badge</span>
+          </header>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-gutter-md">
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Participant ID</span>
+              <input id="child-id" type="text" value="sub-014" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 font-mono text-mono-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs sm:col-span-2 md:col-span-1">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Child Name</span>
+              <input id="child-name" type="text" value="Aarav Mehta" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Age (Years)</span>
+              <input id="child-age" type="number" step="0.1" min="4" max="18" value="8.5" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 font-mono text-mono-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Assessment Date</span>
+              <input id="assess-date" type="date" value="2026-12-16" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 font-mono text-mono-sm text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+          </div>
+        </article>
+
+        <!-- Core 4 Dyscalculia Parameters Card -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md pb-gutter-sm border-b border-light-outline-variant">
+            <div>
+              <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">4 Core Dyscalculia Parameters</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Weighted clinical stratification model (normalized 0.00–1.00)</p>
+            </div>
+
+            <!-- Dual-Mode Segmented Toggle -->
+            <div class="inline-flex shrink-0 p-1 rounded bg-light-surface-container-low border border-light-outline-variant" role="tablist" aria-label="Parameter input mode">
+              <button type="button" id="mode-direct-btn" role="tab" aria-selected="true" class="whitespace-nowrap px-3 py-1.5 rounded bg-light-primary text-light-on-primary transition-colors duration-state-change">
+                <span class="font-label text-label-md" data-design-text-token="label-md">Direct Scores</span>
+              </button>
+              <button type="button" id="mode-raw-btn" role="tab" aria-selected="false" class="whitespace-nowrap px-3 py-1.5 rounded text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+                <span class="font-label text-label-md" data-design-text-token="label-md">Raw Task Metrics</span>
+              </button>
+            </div>
+          </header>
+
+          <!-- Mode 1: Direct Normalized Parameters -->
+          <div id="direct-inputs-panel" class="flex flex-col gap-gutter-md">
+
+            <!-- Parameter 1: Slope_NDE -->
+            <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-sm">
+              <div class="flex items-start justify-between gap-gutter-md">
+                <div>
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">1. Numerical Distance Effect (Slope_NDE)</span>
+                    <span class="px-2 py-0.5 rounded-full bg-light-surface-variant text-light-on-surface-variant font-mono text-mono-sm" data-design-text-token="mono-sm">Weight 35%</span>
+                  </div>
+                  <p class="font-body text-body-sm text-light-on-surface-variant mt-0.5" data-design-text-token="body-sm">
+                    Processing delay discriminating close numbers (e.g. 8 vs 9) vs. distant numbers (2 vs 9). Higher = greater impairment.
+                  </p>
+                </div>
+                <input id="num-nde" type="number" min="0" max="1" step="0.01" value="0.58" aria-label="Slope NDE numeric input" class="w-24 rounded border border-light-outline-variant bg-light-surface-container-lowest px-2.5 py-1.5 font-mono text-mono-md text-light-on-surface text-right tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </div>
+              <input id="slider-nde" type="range" min="0" max="1" step="0.01" value="0.58" aria-label="Slope NDE slider" class="w-full cursor-pointer">
+            </div>
+
+            <!-- Parameter 2: R_subitizing -->
+            <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-sm">
+              <div class="flex items-start justify-between gap-gutter-md">
+                <div>
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">2. Subitizing Discontinuity Index (R_subitizing)</span>
+                    <span class="px-2 py-0.5 rounded-full bg-light-surface-variant text-light-on-surface-variant font-mono text-mono-sm" data-design-text-token="mono-sm">Weight 30%</span>
+                  </div>
+                  <p class="font-body text-body-sm text-light-on-surface-variant mt-0.5" data-design-text-token="body-sm">
+                    Discontinuity between parallel dot recognition (1–3 items) and serial counting (≥4 items). Higher = greater deficit.
+                  </p>
+                </div>
+                <input id="num-sub" type="number" min="0" max="1" step="0.01" value="0.61" aria-label="R subitizing numeric input" class="w-24 rounded border border-light-outline-variant bg-light-surface-container-lowest px-2.5 py-1.5 font-mono text-mono-md text-light-on-surface text-right tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </div>
+              <input id="slider-sub" type="range" min="0" max="1" step="0.01" value="0.61" aria-label="R subitizing slider" class="w-full cursor-pointer">
+            </div>
+
+            <!-- Parameter 3: NL_Linearity -->
+            <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-sm">
+              <div class="flex items-start justify-between gap-gutter-md">
+                <div>
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">3. Mental Number Line Linearity (NL_Linearity)</span>
+                    <span class="px-2 py-0.5 rounded-full bg-light-surface-variant text-light-on-surface-variant font-mono text-mono-sm" data-design-text-token="mono-sm">Weight 20% (1 − NL)</span>
+                  </div>
+                  <p class="font-body text-body-sm text-light-on-surface-variant mt-0.5" data-design-text-token="body-sm">
+                    R² linearity of spatial number-line estimation. Lower linearity increases risk via (1.0 − NL_Linearity).
+                  </p>
+                </div>
+                <input id="num-nl" type="number" min="0" max="1" step="0.01" value="0.72" aria-label="NL Linearity numeric input" class="w-24 rounded border border-light-outline-variant bg-light-surface-container-lowest px-2.5 py-1.5 font-mono text-mono-md text-light-on-surface text-right tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </div>
+              <input id="slider-nl" type="range" min="0" max="1" step="0.01" value="0.72" aria-label="NL Linearity slider" class="w-full cursor-pointer">
+            </div>
+
+            <!-- Parameter 4: Kinematic_Jitter -->
+            <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-sm">
+              <div class="flex items-start justify-between gap-gutter-md">
+                <div>
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">4. Kinematic Jitter (Hesitation Deviations)</span>
+                    <span class="px-2 py-0.5 rounded-full bg-light-surface-variant text-light-on-surface-variant font-mono text-mono-sm" data-design-text-token="mono-sm">Weight 15%</span>
+                  </div>
+                  <p class="font-body text-body-sm text-light-on-surface-variant mt-0.5" data-design-text-token="body-sm">
+                    Motor trajectory hesitation and response latency variance during decision execution. Higher = greater hesitation.
+                  </p>
+                </div>
+                <input id="num-jit" type="number" min="0" max="1" step="0.01" value="0.49" aria-label="Kinematic Jitter numeric input" class="w-24 rounded border border-light-outline-variant bg-light-surface-container-lowest px-2.5 py-1.5 font-mono text-mono-md text-light-on-surface text-right tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </div>
+              <input id="slider-jit" type="range" min="0" max="1" step="0.01" value="0.49" aria-label="Kinematic Jitter slider" class="w-full cursor-pointer">
+            </div>
+          </div>
+
+          <!-- Mode 2: Raw Cognitive Task Metrics -->
+          <div id="raw-inputs-panel" class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md" hidden>
+            <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-sm">
+              <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Subtraction vs. Addition RT</span>
+              <p class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Slope_NDE = (SUB_t1 / ADD_t1) × 0.45</p>
+              <div class="grid grid-cols-2 gap-gutter-sm">
+                <label class="flex flex-col gap-1">
+                  <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">SUB_t1 (ms)</span>
+                  <input id="raw-sub" type="number" min="100" max="10000" value="1850" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-2.5 py-1.5 font-mono text-mono-md tabular-nums">
+                </label>
+                <label class="flex flex-col gap-1">
+                  <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">ADD_t1 (ms)</span>
+                  <input id="raw-add" type="number" min="100" max="10000" value="1435" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-2.5 py-1.5 font-mono text-mono-md tabular-nums">
+                </label>
+              </div>
+            </div>
+
+            <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-sm">
+              <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Number Sense Fluency (NS_t1)</span>
+              <p class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">R_subitizing = 1.2 − (NS_t1 / 45.0)</p>
+              <label class="flex flex-col gap-1">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">NS_t1 Score (0–54)</span>
+                <input id="raw-ns" type="number" min="0" max="54" step="1" value="27" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-2.5 py-1.5 font-mono text-mono-md tabular-nums">
+              </label>
+            </div>
+
+            <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-sm">
+              <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Number Comparison (NC_t1)</span>
+              <p class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">NL_Linearity = 0.99 − min(|NC_t1|/2000 × 0.15, 0.4)</p>
+              <label class="flex flex-col gap-1">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">NC_t1 Latency (ms)</span>
+                <input id="raw-nc" type="number" min="0" max="6000" step="50" value="3600" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-2.5 py-1.5 font-mono text-mono-md tabular-nums">
+              </label>
+            </div>
+
+            <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-sm">
+              <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Decision Movement (DM_t1)</span>
+              <p class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">Kinematic_Jitter = min(DM_t1 / 5000, 1.0) × 0.8</p>
+              <label class="flex flex-col gap-1">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">DM_t1 Duration (ms)</span>
+                <input id="raw-dm" type="number" min="0" max="6000" step="50" value="3060" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-2.5 py-1.5 font-mono text-mono-md tabular-nums">
+              </label>
+            </div>
+          </div>
+        </article>
+
+        <!-- Number Sense & Number Recognition Sub-domain Card -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-md">
+            <div>
+              <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Number Sense &amp; Number Recognition</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Foundational numeracy sub-domains evaluated alongside the 4 core biomarkers</p>
+            </div>
+            <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">psychology</span>
+          </header>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Number Sense</span>
+                <span id="ns-badge" class="px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-md" data-design-text-token="label-md">Delayed</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                Non-symbolic magnitude estimation &amp; quantity discrimination accuracy (%).
+              </p>
+              <div class="flex items-center gap-gutter-md">
+                <input id="slider-number-sense" type="range" min="0" max="100" step="1" value="62" aria-label="Number Sense percentage slider" class="flex-1 cursor-pointer">
+                <span id="val-number-sense" class="font-mono text-mono-md text-light-on-surface tabular-nums w-12 text-right" data-design-text-token="mono-md">62%</span>
+              </div>
+            </div>
+
+            <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Number Recognition</span>
+                <span id="nr-badge" class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-md" data-design-text-token="label-md">Adequate</span>
+              </div>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                Arabic digit identification &amp; symbol-to-quantity mapping fluency (%).
+              </p>
+              <div class="flex items-center gap-gutter-md">
+                <input id="slider-number-rec" type="range" min="0" max="100" step="1" value="76" aria-label="Number Recognition percentage slider" class="flex-1 cursor-pointer">
+                <span id="val-number-rec" class="font-mono text-mono-md text-light-on-surface tabular-nums w-12 text-right" data-design-text-token="mono-md">76%</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Right 5 Columns: Sticky Live Classification Summary -->
+      <aside class="lg:col-span-5 lg:sticky lg:top-24 flex flex-col gap-gutter-lg">
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-lg">
+          <header class="flex items-start justify-between gap-gutter-md">
+            <div>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Live Classification</h2>
+              <p id="summary-subtitle" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Participant sub-014 · Aarav Mehta (8.5 yrs)</p>
+            </div>
+            <!-- Status Badge -->
+            <span id="risk-badge" data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-warning-container text-on-warning-container shrink-0">
+              <span id="risk-badge-icon" class="material-symbols-outlined text-body-md" aria-hidden="true">warning</span>
+              <span id="risk-badge-text" class="font-label text-label-md" data-design-text-token="label-md">BORDERLINE</span>
+            </span>
+          </header>
+
+          <!-- Composite Risk Score Gauge -->
+          <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant flex items-center gap-gutter-lg">
+            <div class="relative w-28 h-28 shrink-0 flex items-center justify-center">
+              <svg viewBox="0 0 120 120" class="w-full h-full -rotate-90" aria-hidden="true">
+                <circle cx="60" cy="60" r="50" fill="none" stroke="#E3E2DF" stroke-width="10"></circle>
+                <circle id="gauge-arc" cx="60" cy="60" r="50" fill="none" stroke="#B45309" stroke-width="10" stroke-linecap="round" stroke-dasharray="314.16" stroke-dashoffset="150"></circle>
+              </svg>
+              <div class="absolute inset-0 flex flex-col items-center justify-center">
+                <span id="composite-score-display" class="font-mono text-mono-lg text-light-on-surface tabular-nums" data-design-text-token="mono-lg">0.5155</span>
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Risk Score</span>
+              </div>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span id="verdict-title" class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">At-Risk / Borderline Profile</span>
+              <p id="verdict-action" class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                Provide non-symbolic targeted training and schedule 3-month re-evaluation.
+              </p>
+              <div class="flex items-center gap-gutter-sm mt-1 font-mono text-mono-sm text-light-on-surface-variant">
+                <span data-design-text-token="mono-sm">&lt;0.40 Low</span>
+                <span>·</span>
+                <span data-design-text-token="mono-sm">0.40–0.74 Borderline</span>
+                <span>·</span>
+                <span data-design-text-token="mono-sm">≥0.75 High</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Weighted Parameter Contribution Breakdown -->
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-label text-label-md text-light-on-surface-variant uppercase tracking-wider" data-design-text-token="label-md">Weighted Risk Contributions</h3>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <div>
+                <div class="flex justify-between text-body-sm mb-1">
+                  <span class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Slope_NDE (× 0.35)</span>
+                  <span id="contrib-nde" class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">+0.2030</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+                  <div id="bar-nde" class="h-full rounded-full bg-light-primary transition-all duration-state-change" style="width: 58%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-body-sm mb-1">
+                  <span class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">R_subitizing (× 0.30)</span>
+                  <span id="contrib-sub" class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">+0.1830</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+                  <div id="bar-sub" class="h-full rounded-full bg-light-primary transition-all duration-state-change" style="width: 61%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-body-sm mb-1">
+                  <span class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">1 − NL_Linearity (× 0.20)</span>
+                  <span id="contrib-nl" class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">+0.0560</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+                  <div id="bar-nl" class="h-full rounded-full bg-light-secondary transition-all duration-state-change" style="width: 28%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-body-sm mb-1">
+                  <span class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Kinematic_Jitter (× 0.15)</span>
+                  <span id="contrib-jit" class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">+0.0735</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+                  <div id="bar-jit" class="h-full rounded-full bg-light-secondary transition-all duration-state-change" style="width: 49%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Number Sense & Recognition Summary Strip -->
+          <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <div class="p-2.5 rounded bg-light-surface-container-low">
+              <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Number Sense</span>
+              <span id="summary-ns" class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">62% · Delayed</span>
+            </div>
+            <div class="p-2.5 rounded bg-light-surface-container-low">
+              <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Number Recognition</span>
+              <span id="summary-nr" class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">76% · Adequate</span>
+            </div>
+          </div>
+
+          <footer class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-sm">
+            <button id="generate-report-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">assignment_add</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Generate Full Clinical Report</span>
+            </button>
+          </footer>
+        </article>
+      </aside>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      const PRESETS = {
+        'sub-001': {
+          id: 'sub-001', name: 'Maya Lin', age: 9.1,
+          nde: 0.24, sub: 0.22, nl: 0.91, jit: 0.19,
+          ns: 88, nr: 92,
+          rawSub: 1050, rawAdd: 1960, rawNs: 44, rawNc: 1100, rawDm: 1180
+        },
+        'sub-014': {
+          id: 'sub-014', name: 'Aarav Mehta', age: 8.5,
+          nde: 0.58, sub: 0.61, nl: 0.72, jit: 0.49,
+          ns: 62, nr: 76,
+          rawSub: 1850, rawAdd: 1435, rawNs: 27, rawNc: 3600, rawDm: 3060
+        },
+        'sub-027': {
+          id: 'sub-027', name: 'Liam O\'Connor', age: 7.8,
+          nde: 0.84, sub: 0.82, nl: 0.61, jit: 0.76,
+          ns: 38, nr: 48,
+          rawSub: 2680, rawAdd: 1435, rawNs: 17, rawNc: 5100, rawDm: 4750
+        }
+      };
+
+      const el = (id) => document.getElementById(id);
+      const clamp = (v, min, max) => Math.max(min, Math.min(max, isNaN(v) ? 0 : v));
+
+      let activeMode = 'direct';
+
+      function getSubdomainLabel(pct) {
+        if (pct >= 75) return { label: 'Adequate', cls: 'bg-success-container text-on-success-container' };
+        if (pct >= 50) return { label: 'Delayed', cls: 'bg-warning-container text-on-warning-container' };
+        return { label: 'Deficit', cls: 'bg-light-error-container text-light-on-error-container' };
+      }
+
+      function computeAndRender() {
+        const nde = clamp(parseFloat(el('num-nde').value), 0, 1);
+        const sub = clamp(parseFloat(el('num-sub').value), 0, 1);
+        const nl = clamp(parseFloat(el('num-nl').value), 0, 1);
+        const jit = clamp(parseFloat(el('num-jit').value), 0, 1);
+        const nsPct = clamp(parseInt(el('slider-number-sense').value, 10), 0, 100);
+        const nrPct = clamp(parseInt(el('slider-number-rec').value, 10), 0, 100);
+
+        const cNde = nde * 0.35;
+        const cSub = sub * 0.30;
+        const cNl = (1.0 - nl) * 0.20;
+        const cJit = jit * 0.15;
+        const composite = clamp(cNde + cSub + cNl + cJit, 0, 1);
+
+        el('composite-score-display').textContent = composite.toFixed(4);
+        el('contrib-nde').textContent = '+' + cNde.toFixed(4);
+        el('contrib-sub').textContent = '+' + cSub.toFixed(4);
+        el('contrib-nl').textContent = '+' + cNl.toFixed(4);
+        el('contrib-jit').textContent = '+' + cJit.toFixed(4);
+
+        el('bar-nde').style.width = (nde * 100).toFixed(0) + '%';
+        el('bar-sub').style.width = (sub * 100).toFixed(0) + '%';
+        el('bar-nl').style.width = ((1 - nl) * 100).toFixed(0) + '%';
+        el('bar-jit').style.width = (jit * 100).toFixed(0) + '%';
+
+        const arc = el('gauge-arc');
+        const circ = 314.16;
+        arc.setAttribute('stroke-dashoffset', (circ * (1 - composite)).toFixed(2));
+
+        const badge = el('risk-badge');
+        const badgeIcon = el('risk-badge-icon');
+        const badgeText = el('risk-badge-text');
+        const verdictTitle = el('verdict-title');
+        const verdictAction = el('verdict-action');
+
+        if (composite >= 0.75) {
+          arc.setAttribute('stroke', '#BA1A1A');
+          badge.className = 'inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-light-error-container text-light-on-error-container shrink-0';
+          badgeIcon.textContent = 'error';
+          badgeText.textContent = 'HIGH RISK';
+          verdictTitle.textContent = 'Dyscalculic — High Risk';
+          verdictAction.textContent = 'Direct to urgent clinical/neurological intervention & formal diagnostic assessment.';
+        } else if (composite >= 0.40) {
+          arc.setAttribute('stroke', '#B45309');
+          badge.className = 'inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-warning-container text-on-warning-container shrink-0';
+          badgeIcon.textContent = 'warning';
+          badgeText.textContent = 'BORDERLINE';
+          verdictTitle.textContent = 'At-Risk / Borderline Profile';
+          verdictAction.textContent = 'Provide non-symbolic targeted training and schedule 3-month re-evaluation.';
+        } else {
+          arc.setAttribute('stroke', '#166534');
+          badge.className = 'inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-success-container text-on-success-container shrink-0';
+          badgeIcon.textContent = 'check_circle';
+          badgeText.textContent = 'LOW RISK';
+          verdictTitle.textContent = 'Non-Dyscalculic — Low Risk';
+          verdictAction.textContent = 'Routine classroom monitoring; normal accuracy profiles detected.';
+        }
+
+        el('val-number-sense').textContent = nsPct + '%';
+        el('val-number-rec').textContent = nrPct + '%';
+        const nsInfo = getSubdomainLabel(nsPct);
+        const nrInfo = getSubdomainLabel(nrPct);
+        el('ns-badge').textContent = nsInfo.label;
+        el('ns-badge').className = 'px-2.5 py-0.5 rounded-full font-label text-label-md ' + nsInfo.cls;
+        el('nr-badge').textContent = nrInfo.label;
+        el('nr-badge').className = 'px-2.5 py-0.5 rounded-full font-label text-label-md ' + nrInfo.cls;
+
+        el('summary-ns').textContent = nsPct + '% · ' + nsInfo.label;
+        el('summary-nr').textContent = nrPct + '% · ' + nrInfo.label;
+
+        const cid = el('child-id').value || 'sub-000';
+        const cname = el('child-name').value || 'Unnamed Child';
+        const cage = el('child-age').value || '8.0';
+        el('summary-subtitle').textContent = `Participant ${cid} · ${cname} (${cage} yrs)`;
+
+        const payload = {
+          id: cid,
+          name: cname,
+          age: cage,
+          date: el('assess-date').value || '2026-12-16',
+          nde, sub, nl, jit,
+          composite,
+          nsPct, nrPct,
+          riskLevel: badgeText.textContent,
+          verdictTitle: verdictTitle.textContent,
+          verdictAction: verdictAction.textContent
+        };
+        try {
+          localStorage.setItem('numeradx_assessment', JSON.stringify(payload));
+        } catch (e) {}
+      }
+
+      function syncFromRaw() {
+        const rawSub = parseFloat(el('raw-sub').value) || 1850;
+        const rawAdd = Math.max(parseFloat(el('raw-add').value) || 1435, 1);
+        const rawNs = parseFloat(el('raw-ns').value) || 27;
+        const rawNc = parseFloat(el('raw-nc').value) || 3600;
+        const rawDm = parseFloat(el('raw-dm').value) || 3060;
+
+        const nde = clamp((rawSub / rawAdd) * 0.45, 0, 1);
+        const sub = clamp(1.2 - (rawNs / 45.0), 0, 1);
+        const nl = clamp(0.99 - Math.min(Math.abs(rawNc / 2000.0) * 0.15, 0.4), 0, 1);
+        const jit = clamp(Math.min(rawDm / 5000.0, 1.0) * 0.8, 0, 1);
+
+        el('num-nde').value = nde.toFixed(2);
+        el('slider-nde').value = nde.toFixed(2);
+        el('num-sub').value = sub.toFixed(2);
+        el('slider-sub').value = sub.toFixed(2);
+        el('num-nl').value = nl.toFixed(2);
+        el('slider-nl').value = nl.toFixed(2);
+        el('num-jit').value = jit.toFixed(2);
+        el('slider-jit').value = jit.toFixed(2);
+        computeAndRender();
+      }
+
+      function bindPair(sliderId, numId) {
+        el(sliderId).addEventListener('input', () => {
+          el(numId).value = parseFloat(el(sliderId).value).toFixed(2);
+          computeAndRender();
+        });
+        el(numId).addEventListener('input', () => {
+          const val = clamp(parseFloat(el(numId).value), 0, 1);
+          el(sliderId).value = val;
+          computeAndRender();
+        });
+      }
+
+      bindPair('slider-nde', 'num-nde');
+      bindPair('slider-sub', 'num-sub');
+      bindPair('slider-nl', 'num-nl');
+      bindPair('slider-jit', 'num-jit');
+
+      ['raw-sub', 'raw-add', 'raw-ns', 'raw-nc', 'raw-dm'].forEach((id) => {
+        el(id).addEventListener('input', syncFromRaw);
+      });
+
+      ['slider-number-sense', 'slider-number-rec', 'child-id', 'child-name', 'child-age', 'assess-date'].forEach((id) => {
+        el(id).addEventListener('input', computeAndRender);
+      });
+
+      el('mode-direct-btn').addEventListener('click', () => {
+        activeMode = 'direct';
+        el('direct-inputs-panel').hidden = false;
+        el('raw-inputs-panel').hidden = true;
+        el('mode-direct-btn').className = 'px-3 py-1.5 rounded bg-light-primary text-light-on-primary transition-colors duration-state-change';
+        el('mode-raw-btn').className = 'px-3 py-1.5 rounded text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change';
+      });
+
+      el('mode-raw-btn').addEventListener('click', () => {
+        activeMode = 'raw';
+        el('direct-inputs-panel').hidden = true;
+        el('raw-inputs-panel').hidden = false;
+        el('mode-raw-btn').className = 'px-3 py-1.5 rounded bg-light-primary text-light-on-primary transition-colors duration-state-change';
+        el('mode-direct-btn').className = 'px-3 py-1.5 rounded text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change';
+      });
+
+      function applyPreset(key) {
+        const p = PRESETS[key];
+        if (!p) return;
+        el('child-id').value = p.id;
+        el('child-name').value = p.name;
+        el('child-age').value = p.age;
+        el('num-nde').value = p.nde.toFixed(2);
+        el('slider-nde').value = p.nde;
+        el('num-sub').value = p.sub.toFixed(2);
+        el('slider-sub').value = p.sub;
+        el('num-nl').value = p.nl.toFixed(2);
+        el('slider-nl').value = p.nl;
+        el('num-jit').value = p.jit.toFixed(2);
+        el('slider-jit').value = p.jit;
+        el('slider-number-sense').value = p.ns;
+        el('slider-number-rec').value = p.nr;
+        el('raw-sub').value = p.rawSub;
+        el('raw-add').value = p.rawAdd;
+        el('raw-ns').value = p.rawNs;
+        el('raw-nc').value = p.rawNc;
+        el('raw-dm').value = p.rawDm;
+
+        document.querySelectorAll('.preset-btn').forEach((b) => {
+          if (b.dataset.preset === key) {
+            b.className = 'preset-btn px-3 py-1.5 rounded border border-light-primary bg-light-surface-variant text-light-on-surface transition-colors duration-state-change';
+          } else {
+            b.className = 'preset-btn px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest hover:border-light-primary text-light-on-surface transition-colors duration-state-change';
+          }
+        });
+        computeAndRender();
+      }
+
+      document.querySelectorAll('.preset-btn').forEach((btn) => {
+        btn.addEventListener('click', () => applyPreset(btn.dataset.preset));
+      });
+
+      el('reset-btn').addEventListener('click', () => applyPreset('sub-014'));
+
+      el('generate-report-btn').addEventListener('click', () => {
+        computeAndRender();
+        window.location.href = '../clinical-report/ClinicalReport.html';
+      });
+
+      computeAndRender();
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,736 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dyscalculia Screening Test — NumeraDx</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1ee73aa94c43bcd3===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#14422D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2D5A43',
+        'light-on-primary-container': '#9FCFB2',
+        'light-secondary': '#A04028',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE8769',
+        'light-on-secondary-container': '#74200A',
+        'light-tertiary': '#5B2D2F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#764345',
+        'light-on-tertiary-container': '#F8B3B5',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9F6',
+        'light-on-background': '#1A1C1A',
+        'light-surface': '#FAF9F6',
+        'light-surface-dim': '#DBDAD7',
+        'light-surface-bright': '#FAF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F0',
+        'light-surface-container': '#EFEEEB',
+        'light-surface-container-high': '#E9E8E5',
+        'light-surface-container-highest': '#E3E2DF',
+        'light-on-surface': '#1A1C1A',
+        'light-surface-variant': '#DDE5DD',
+        'light-on-surface-variant': '#414943',
+        'light-outline': '#717973',
+        'light-outline-variant': '#C0C9C1',
+        'light-inverse-surface': '#2F312F',
+        'light-inverse-on-surface': '#F2F1EE',
+        'light-inverse-primary': '#A1D1B4',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#A1D1B4',
+        'dark-on-primary': '#063824',
+        'dark-primary-container': '#2D5A43',
+        'dark-on-primary-container': '#9FCFB2',
+        'dark-secondary': '#FFB4A2',
+        'dark-on-secondary': '#611201',
+        'dark-secondary-container': '#832B15',
+        'dark-on-secondary-container': '#FFA088',
+        'dark-tertiary': '#FAB5B6',
+        'dark-on-tertiary': '#4F2325',
+        'dark-tertiary-container': '#764345',
+        'dark-on-tertiary-container': '#F8B3B5',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121412',
+        'dark-on-background': '#E3E2DF',
+        'dark-surface': '#121412',
+        'dark-surface-dim': '#121412',
+        'dark-surface-bright': '#383938',
+        'dark-surface-container-lowest': '#0D0F0D',
+        'dark-surface-container-low': '#1A1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#292A29',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E3E2DF',
+        'dark-surface-variant': '#414943',
+        'dark-on-surface-variant': '#C0C9C1',
+        'dark-outline': '#8B938C',
+        'dark-outline-variant': '#414943',
+        'dark-inverse-surface': '#E3E2DF',
+        'dark-inverse-on-surface': '#2F312F',
+        'dark-inverse-primary': '#3A674F',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Outfit"', 'sans-serif'],
+        'headline': ['"Outfit"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    input[type="range"] {
+      accent-color: #14422D;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-light-surface text-light-on-surface font-body flex flex-col">
+
+  <!-- Shared App Shell Header -->
+  <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+    <div class="max-w-[1320px] mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-lg">
+      <div class="flex items-center gap-gutter-md">
+        <div class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">calculate</span>
+        </div>
+        <div>
+          <span class="font-headline text-title-lg text-light-on-surface block leading-none" data-design-text-token="title-lg">NumeraDx</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Pediatric Dyscalculia Classifier</span>
+        </div>
+      </div>
+
+      <nav aria-label="Primary navigation" class="flex items-center gap-gutter-sm">
+        <a href="../screening-test/ScreeningTest.html" aria-current="page" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded bg-light-primary text-light-on-primary transition-colors duration-state-change whitespace-nowrap">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">quiz</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Screening Test</span>
+        </a>
+        <a href="../clinical-classifier/ClinicalClassifier.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change whitespace-nowrap">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">tune</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Classifier Workbench</span>
+        </a>
+        <a href="../clinical-report/ClinicalReport.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change whitespace-nowrap">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">description</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Clinical Report</span>
+        </a>
+      </nav>
+
+      <div class="hidden md:flex items-center gap-gutter-xs px-3 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant">
+        <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">science</span>
+        <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">4-Parameter Clinical Engine</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 w-full max-w-[1320px] mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-lg">
+
+    <!-- Page Header -->
+    <section class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-md">
+      <div class="max-w-prose">
+        <h1 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+          Interactive Dyscalculia Screening Test
+        </h1>
+        <p class="font-body text-body-md text-light-on-surface-variant mt-1 text-pretty" data-design-text-token="body-md">
+          Complete the 8 guided numeracy tasks below. Response latency, accuracy, and optional webcam attention telemetry automatically compute dyscalculia severity and generate a diagnostic report.
+        </p>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button id="quick-finish-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest hover:bg-light-surface-container-low text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">fast_forward</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Preview Completed Severity</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 12-Column Grid: 7 Cols Interactive Test + 5 Cols Webcam & Telemetry -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+      <!-- Left 7 Columns: Child Setup + Question Stage + Results Stage -->
+      <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+
+        <!-- Child Quick Intake Bar -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Participant ID</span>
+            <input id="test-child-id" type="text" value="sub-014" class="w-full rounded border border-light-outline-variant bg-light-surface-container-low px-3 py-1.5 font-mono text-mono-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Child Name</span>
+            <input id="test-child-name" type="text" value="Aarav Mehta" class="w-full rounded border border-light-outline-variant bg-light-surface-container-low px-3 py-1.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Age (Years)</span>
+            <input id="test-child-age" type="number" step="0.1" min="4" max="18" value="8.5" class="w-full rounded border border-light-outline-variant bg-light-surface-container-low px-3 py-1.5 font-mono text-mono-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+        </article>
+
+        <!-- Active Question Card -->
+        <article id="question-card" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-lg">
+          <!-- Progress Header -->
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-md">
+              <span id="q-domain-badge" class="px-3 py-1 rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-md" data-design-text-token="label-md">
+                Subitizing · Parallel Recognition
+              </span>
+              <span id="q-counter" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">
+                Question 1 of 8
+              </span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+              <div id="q-progress-bar" class="h-full rounded-full bg-light-primary transition-all duration-surface-enter" style="width: 12.5%"></div>
+            </div>
+          </div>
+
+          <!-- Question Prompt & Interactive Stimulus -->
+          <div class="flex flex-col gap-gutter-md">
+            <h2 id="q-title" class="font-headline text-headline-md text-light-on-surface text-balance" data-design-text-token="headline-md">
+              How many dots appear in the box?
+            </h2>
+            <p id="q-subtitle" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Answer as quickly and accurately as you can without counting one by one.
+            </p>
+
+            <!-- Stimulus Container -->
+            <div id="q-stimulus" class="min-h-[200px] rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex items-center justify-center">
+              <!-- Rendered dynamically per question -->
+            </div>
+          </div>
+
+          <!-- Answer Controls Container -->
+          <div id="q-answers" class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-md">
+            <!-- Rendered dynamically per question -->
+          </div>
+        </article>
+
+        <!-- Completed Screening Severity & Diagnosis Card (Hidden until test finishes) -->
+        <article id="results-card" hidden data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-lg">
+          <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant">
+            <div>
+              <span class="font-label text-label-sm text-light-primary uppercase tracking-wider" data-design-text-token="label-sm">Screening Complete</span>
+              <h2 class="font-headline text-headline-md text-light-on-surface mt-0.5" data-design-text-token="headline-md">Diagnostic Severity Result</h2>
+            </div>
+            <span id="res-severity-badge" class="inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-warning-container text-on-warning-container font-label text-label-md" data-design-text-token="label-md">
+              MODERATE / BORDERLINE
+            </span>
+          </header>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+            <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant">
+              <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Composite Risk</span>
+              <span id="res-composite" class="font-mono text-mono-lg text-light-on-surface tabular-nums" data-design-text-token="mono-lg">0.5420</span>
+            </div>
+            <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant">
+              <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Number Sense</span>
+              <span id="res-ns" class="font-mono text-mono-lg text-light-on-surface tabular-nums" data-design-text-token="mono-lg">65%</span>
+            </div>
+            <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant">
+              <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Number Recognition</span>
+              <span id="res-nr" class="font-mono text-mono-lg text-light-on-surface tabular-nums" data-design-text-token="mono-lg">80%</span>
+            </div>
+          </div>
+
+          <p id="res-summary-text" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Screening responses and reaction-time latencies indicate moderate difficulty in subitizing and numerical distance discrimination.
+          </p>
+
+          <footer class="pt-gutter-md border-t border-light-outline-variant flex flex-wrap items-center gap-gutter-md">
+            <a href="../clinical-report/ClinicalReport.html" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">description</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Open Full Clinical Report</span>
+            </a>
+            <a href="../clinical-classifier/ClinicalClassifier.html" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest hover:bg-light-surface-container-low text-light-on-surface transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">tune</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Adjust in Classifier</span>
+            </a>
+            <button id="retake-btn" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">replay</span>
+              <span class="font-label text-label-md" data-design-text-token="label-md">Retake Test</span>
+            </button>
+          </footer>
+        </article>
+      </div>
+
+      <!-- Right 5 Columns: Webcam Attention & Kinematic Telemetry Panel -->
+      <aside class="lg:col-span-5 flex flex-col gap-gutter-lg">
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-md">
+            <div>
+              <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Webcam &amp; Response Telemetry</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Optional camera feed for attention &amp; hesitation tracking</p>
+            </div>
+            <span id="cam-status-badge" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-on-surface-variant shrink-0" data-design-text-token="label-sm">
+              Camera Off
+            </span>
+          </header>
+
+          <!-- Live Webcam Preview Container -->
+          <div class="relative w-full aspect-video rounded bg-light-inverse-surface overflow-hidden flex items-center justify-center border border-light-outline-variant">
+            <video id="webcam-video" autoplay playsinline muted hidden class="w-full h-full object-cover"></video>
+            <div id="webcam-placeholder" class="flex flex-col items-center justify-center gap-gutter-sm p-gutter-lg text-center">
+              <span class="material-symbols-outlined text-display-lg text-light-inverse-on-surface opacity-70" aria-hidden="true">videocam_off</span>
+              <p id="webcam-msg" class="font-body text-body-sm text-light-inverse-on-surface opacity-80 max-w-xs" data-design-text-token="body-sm">
+                Enable webcam to observe child focus and hesitation during the screening tasks.
+              </p>
+            </div>
+          </div>
+
+          <button id="toggle-webcam-btn" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded border border-light-primary bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-variant transition-colors duration-state-change">
+            <span id="cam-btn-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">videocam</span>
+            <span id="cam-btn-text" class="font-label text-label-lg" data-design-text-token="label-lg">Enable Webcam</span>
+          </button>
+
+          <!-- Live Session Metrics -->
+          <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <div class="p-3 rounded bg-light-surface-container-low">
+              <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Current Task RT</span>
+              <span id="live-rt" class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">0 ms</span>
+            </div>
+            <div class="p-3 rounded bg-light-surface-container-low">
+              <span class="font-label text-label-sm text-light-on-surface-variant block" data-design-text-token="label-sm">Tasks Answered</span>
+              <span id="live-answered" class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">0 / 8</span>
+            </div>
+          </div>
+        </article>
+      </aside>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      const QUESTIONS = [
+        {
+          id: 'sub_small',
+          domain: 'Subitizing · Parallel (1–3)',
+          title: 'How many dots appear in the box?',
+          subtitle: 'Answer as quickly as possible without counting one by one.',
+          type: 'dots',
+          dots: 3,
+          options: ['2', '3', '4', '5'],
+          correct: '3'
+        },
+        {
+          id: 'sub_large',
+          domain: 'Subitizing · Serial (≥4)',
+          title: 'How many dots appear in the box now?',
+          subtitle: 'Recognize or count the group and select the matching number.',
+          type: 'dots',
+          dots: 6,
+          options: ['5', '6', '7', '8'],
+          correct: '6'
+        },
+        {
+          id: 'nde_close',
+          domain: 'Numerical Distance · Close',
+          title: 'Which number is larger?',
+          subtitle: 'Tap the greater number between the two close values.',
+          type: 'compare',
+          left: '8',
+          right: '9',
+          options: ['8', '9'],
+          correct: '9'
+        },
+        {
+          id: 'nde_far',
+          domain: 'Numerical Distance · Far',
+          title: 'Which number is larger?',
+          subtitle: 'Tap the greater number between these two values.',
+          type: 'compare',
+          left: '2',
+          right: '9',
+          options: ['2', '9'],
+          correct: '9'
+        },
+        {
+          id: 'nl_1',
+          domain: 'Mental Number Line',
+          title: 'Where does 37 belong on the 0–100 line?',
+          subtitle: 'Slide the marker to the position of 37, then confirm.',
+          type: 'numberline',
+          target: 37
+        },
+        {
+          id: 'nl_2',
+          domain: 'Mental Number Line',
+          title: 'Where does 74 belong on the 0–100 line?',
+          subtitle: 'Slide the marker to the position of 74, then confirm.',
+          type: 'numberline',
+          target: 74
+        },
+        {
+          id: 'num_sense',
+          domain: 'Number Sense · Magnitude',
+          title: 'Which cluster has more dots?',
+          subtitle: 'Estimate without counting every dot.',
+          type: 'clusters',
+          leftDots: 7,
+          rightDots: 11,
+          options: ['Left Cluster', 'Right Cluster'],
+          correct: 'Right Cluster'
+        },
+        {
+          id: 'num_rec',
+          domain: 'Number Recognition · Digit Mapping',
+          title: 'Which Arabic numeral matches the 9 dots below?',
+          subtitle: 'Select the matching numeral.',
+          type: 'dots',
+          dots: 9,
+          options: ['6', '8', '9', '12'],
+          correct: '9'
+        }
+      ];
+
+      const el = (id) => document.getElementById(id);
+      const clamp = (v, min, max) => Math.max(min, Math.min(max, v));
+
+      let currentIdx = 0;
+      let questionStart = performance.now();
+      let rtInterval = null;
+      let responses = [];
+      let stream = null;
+
+      function renderDotsSVG(count) {
+        const coords = [];
+        for (let i = 0; i < count; i++) {
+          const angle = (i / count) * Math.PI * 2 + 0.4;
+          const r = count <= 3 ? 28 : 48;
+          const cx = 110 + Math.cos(angle) * r * (i % 2 === 0 ? 1 : 0.65);
+          const cy = 75 + Math.sin(angle) * r * (i % 2 === 0 ? 0.9 : 0.6);
+          coords.push(`<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="10" fill="#14422D" />`);
+        }
+        return `<svg viewBox="0 0 220 150" class="w-56 h-36" role="img" aria-label="${count} dots">${coords.join('')}</svg>`;
+      }
+
+      function renderQuestion() {
+        const q = QUESTIONS[currentIdx];
+        questionStart = performance.now();
+        el('q-domain-badge').textContent = q.domain;
+        el('q-counter').textContent = `Question ${currentIdx + 1} of ${QUESTIONS.length}`;
+        el('q-progress-bar').style.width = `${((currentIdx + 1) / QUESTIONS.length) * 100}%`;
+        el('q-title').textContent = q.title;
+        el('q-subtitle').textContent = q.subtitle;
+        el('live-answered').textContent = `${currentIdx} / ${QUESTIONS.length}`;
+
+        const stim = el('q-stimulus');
+        const ans = el('q-answers');
+
+        if (q.type === 'dots') {
+          stim.innerHTML = renderDotsSVG(q.dots);
+          ans.className = 'grid grid-cols-2 sm:grid-cols-4 gap-gutter-md';
+          ans.innerHTML = q.options.map((opt) => `
+            <button type="button" data-answer="${opt}" class="ans-btn py-4 rounded border border-light-outline-variant bg-light-surface-container-lowest hover:border-light-primary hover:bg-light-surface-variant font-mono text-mono-lg text-light-on-surface transition-colors duration-state-change">
+              ${opt}
+            </button>
+          `).join('');
+        } else if (q.type === 'compare') {
+          stim.innerHTML = `
+            <div class="flex items-center gap-gutter-xl">
+              <span class="w-24 h-24 rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center font-mono text-display-lg text-light-on-surface">${q.left}</span>
+              <span class="font-label text-label-lg text-light-on-surface-variant">vs.</span>
+              <span class="w-24 h-24 rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center font-mono text-display-lg text-light-on-surface">${q.right}</span>
+            </div>
+          `;
+          ans.className = 'grid grid-cols-2 gap-gutter-md';
+          ans.innerHTML = q.options.map((opt) => `
+            <button type="button" data-answer="${opt}" class="ans-btn py-4 rounded border border-light-outline-variant bg-light-surface-container-lowest hover:border-light-primary hover:bg-light-surface-variant font-mono text-mono-lg text-light-on-surface transition-colors duration-state-change">
+              ${opt}
+            </button>
+          `).join('');
+        } else if (q.type === 'clusters') {
+          stim.innerHTML = `
+            <div class="grid grid-cols-2 gap-gutter-lg w-full">
+              <div class="p-3 rounded bg-light-surface-container-lowest border border-light-outline-variant flex flex-col items-center">
+                <span class="font-label text-label-sm text-light-on-surface-variant mb-1">Left</span>
+                ${renderDotsSVG(q.leftDots)}
+              </div>
+              <div class="p-3 rounded bg-light-surface-container-lowest border border-light-outline-variant flex flex-col items-center">
+                <span class="font-label text-label-sm text-light-on-surface-variant mb-1">Right</span>
+                ${renderDotsSVG(q.rightDots)}
+              </div>
+            </div>
+          `;
+          ans.className = 'grid grid-cols-2 gap-gutter-md';
+          ans.innerHTML = q.options.map((opt) => `
+            <button type="button" data-answer="${opt}" class="ans-btn py-4 rounded border border-light-outline-variant bg-light-surface-container-lowest hover:border-light-primary hover:bg-light-surface-variant font-label text-label-lg text-light-on-surface transition-colors duration-state-change">
+              ${opt}
+            </button>
+          `).join('');
+        } else if (q.type === 'numberline') {
+          stim.innerHTML = `
+            <div class="w-full max-w-md flex flex-col gap-gutter-md">
+              <div class="flex justify-between font-mono text-mono-md text-light-on-surface">
+                <span>0</span>
+                <span id="nl-current-val" class="text-light-primary font-semibold">50</span>
+                <span>100</span>
+              </div>
+              <input id="nl-slider-input" type="range" min="0" max="100" value="50" class="w-full cursor-pointer">
+            </div>
+          `;
+          const slider = el('nl-slider-input');
+          slider.addEventListener('input', () => {
+            el('nl-current-val').textContent = slider.value;
+          });
+          ans.className = 'grid grid-cols-1 gap-gutter-md';
+          ans.innerHTML = `
+            <button type="button" id="nl-confirm-btn" class="py-3 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg transition-colors duration-state-change">
+              Confirm Position
+            </button>
+          `;
+          el('nl-confirm-btn').addEventListener('click', () => {
+            recordAnswer(parseInt(slider.value, 10));
+          });
+          return;
+        }
+
+        document.querySelectorAll('.ans-btn').forEach((btn) => {
+          btn.addEventListener('click', () => recordAnswer(btn.dataset.answer));
+        });
+      }
+
+      function recordAnswer(val) {
+        const q = QUESTIONS[currentIdx];
+        const rt = Math.round(performance.now() - questionStart);
+        let correct = false;
+        let errorMag = 0;
+
+        if (q.type === 'numberline') {
+          errorMag = Math.abs(val - q.target) / 100;
+          correct = Math.abs(val - q.target) <= 12;
+        } else {
+          correct = val === q.correct;
+        }
+
+        responses.push({ id: q.id, rt, correct, errorMag });
+        currentIdx++;
+
+        if (currentIdx < QUESTIONS.length) {
+          renderQuestion();
+        } else {
+          finishTest();
+        }
+      }
+
+      function finishTest(useDemo) {
+        if (rtInterval) clearInterval(rtInterval);
+        el('question-card').hidden = true;
+        el('results-card').hidden = false;
+        el('live-answered').textContent = `${QUESTIONS.length} / ${QUESTIONS.length}`;
+
+        let nde = 0.58, sub = 0.61, nl = 0.72, jit = 0.49, nsPct = 62, nrPct = 76;
+
+        if (!useDemo && responses.length === QUESTIONS.length) {
+          const rMap = {};
+          responses.forEach((r) => { rMap[r.id] = r; });
+
+          const rtClose = rMap.nde_close.rt;
+          const rtFar = Math.max(rMap.nde_far.rt, 300);
+          nde = clamp(((rtClose / rtFar) * 0.45) + (rMap.nde_close.correct ? 0 : 0.25), 0, 1);
+
+          const subPenalty = (rMap.sub_small.correct ? 0 : 0.25) + (rMap.sub_large.correct ? 0 : 0.25);
+          sub = clamp(((rMap.sub_large.rt - rMap.sub_small.rt) / 3500) + 0.25 + subPenalty, 0, 1);
+
+          const avgNlErr = (rMap.nl_1.errorMag + rMap.nl_2.errorMag) / 2;
+          nl = clamp(1.0 - (avgNlErr * 1.8), 0, 1);
+
+          const avgRt = responses.reduce((a, b) => a + b.rt, 0) / responses.length;
+          jit = clamp(avgRt / 6500, 0.1, 1.0);
+
+          nsPct = clamp(Math.round((rMap.num_sense.correct ? 80 : 40) - (avgNlErr * 40)), 15, 100);
+          nrPct = clamp(Math.round((rMap.num_rec.correct ? 85 : 42) - (rMap.num_rec.rt > 4000 ? 15 : 0)), 15, 100);
+        }
+
+        const composite = clamp((nde * 0.35) + (sub * 0.30) + ((1 - nl) * 0.20) + (jit * 0.15), 0, 1);
+        el('res-composite').textContent = composite.toFixed(4);
+        el('res-ns').textContent = nsPct + '%';
+        el('res-nr').textContent = nrPct + '%';
+
+        const badge = el('res-severity-badge');
+        const summary = el('res-summary-text');
+        let riskLevel = 'LOW RISK';
+        let verdictTitle = 'Non-Dyscalculic — Low Risk';
+        let verdictAction = 'Routine classroom monitoring; normal accuracy profiles detected.';
+
+        if (composite >= 0.75) {
+          riskLevel = 'HIGH RISK';
+          verdictTitle = 'Dyscalculic — High Risk (Severe)';
+          verdictAction = 'Direct to urgent clinical/neurological intervention & formal diagnostic assessment.';
+          badge.className = 'inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-md';
+          badge.textContent = 'SEVERE / HIGH RISK';
+          summary.textContent = 'Screening results indicate severe dyscalculia risk across numerical distance, subitizing, and response latency biomarkers.';
+        } else if (composite >= 0.40) {
+          riskLevel = 'BORDERLINE';
+          verdictTitle = 'At-Risk / Borderline (Moderate)';
+          verdictAction = 'Provide non-symbolic targeted training and schedule 3-month re-evaluation.';
+          badge.className = 'inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-warning-container text-on-warning-container font-label text-label-md';
+          badge.textContent = 'MODERATE / BORDERLINE';
+          summary.textContent = 'Screening responses and reaction-time latencies indicate moderate difficulty in subitizing and numerical distance discrimination.';
+        } else {
+          badge.className = 'inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-md';
+          badge.textContent = 'LOW RISK / NON-DYSCALCULIC';
+          summary.textContent = 'Screening performance falls within typical developmental ranges for age.';
+        }
+
+        const payload = {
+          id: el('test-child-id').value || 'sub-014',
+          name: el('test-child-name').value || 'Aarav Mehta',
+          age: el('test-child-age').value || '8.5',
+          date: '2026-12-16',
+          nde, sub, nl, jit,
+          composite,
+          nsPct, nrPct,
+          riskLevel,
+          verdictTitle,
+          verdictAction
+        };
+        try {
+          localStorage.setItem('numeradx_assessment', JSON.stringify(payload));
+        } catch (e) {}
+      }
+
+      // Webcam Toggle
+      el('toggle-webcam-btn').addEventListener('click', async () => {
+        const video = el('webcam-video');
+        const placeholder = el('webcam-placeholder');
+        const badge = el('cam-status-badge');
+        const btnText = el('cam-btn-text');
+        const btnIcon = el('cam-btn-icon');
+        const msg = el('webcam-msg');
+
+        if (stream) {
+          stream.getTracks().forEach((t) => t.stop());
+          stream = null;
+          video.hidden = true;
+          placeholder.hidden = false;
+          badge.textContent = 'Camera Off';
+          badge.className = 'inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-on-surface-variant shrink-0';
+          btnText.textContent = 'Enable Webcam';
+          btnIcon.textContent = 'videocam';
+          return;
+        }
+
+        if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+          badge.textContent = 'Telemetry Mode';
+          msg.textContent = 'Webcam API unavailable in this browser context; using response-latency telemetry.';
+          return;
+        }
+
+        try {
+          stream = await navigator.mediaDevices.getUserMedia({ video: true, audio: false });
+          video.srcObject = stream;
+          video.hidden = false;
+          placeholder.hidden = true;
+          badge.textContent = 'Camera Active';
+          badge.className = 'inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm shrink-0';
+          btnText.textContent = 'Disable Webcam';
+          btnIcon.textContent = 'videocam_off';
+        } catch (err) {
+          badge.textContent = 'Permission Denied';
+          msg.textContent = 'Camera access was declined. Continuing with response-latency telemetry.';
+        }
+      });
+
+      el('quick-finish-btn').addEventListener('click', () => finishTest(true));
+      el('retake-btn').addEventListener('click', () => {
+        currentIdx = 0;
+        responses = [];
+        el('results-card').hidden = true;
+        el('question-card').hidden = false;
+        renderQuestion();
+        startTimer();
+      });
+
+      function startTimer() {
+        if (rtInterval) clearInterval(rtInterval);
+        rtInterval = setInterval(() => {
+          el('live-rt').textContent = Math.round(performance.now() - questionStart) + ' ms';
+        }, 100);
+      }
+
+      renderQuestion();
+      startTimer();
+    })();
+  </script>
+
+
+</body></html>

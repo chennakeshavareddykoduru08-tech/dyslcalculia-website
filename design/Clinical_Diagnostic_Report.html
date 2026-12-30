@@ -1,0 +1,548 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clinical Diagnostic Report — NumeraDx</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1ee73aa94c43bcd3===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#14422D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2D5A43',
+        'light-on-primary-container': '#9FCFB2',
+        'light-secondary': '#A04028',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE8769',
+        'light-on-secondary-container': '#74200A',
+        'light-tertiary': '#5B2D2F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#764345',
+        'light-on-tertiary-container': '#F8B3B5',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9F6',
+        'light-on-background': '#1A1C1A',
+        'light-surface': '#FAF9F6',
+        'light-surface-dim': '#DBDAD7',
+        'light-surface-bright': '#FAF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F0',
+        'light-surface-container': '#EFEEEB',
+        'light-surface-container-high': '#E9E8E5',
+        'light-surface-container-highest': '#E3E2DF',
+        'light-on-surface': '#1A1C1A',
+        'light-surface-variant': '#DDE5DD',
+        'light-on-surface-variant': '#414943',
+        'light-outline': '#717973',
+        'light-outline-variant': '#C0C9C1',
+        'light-inverse-surface': '#2F312F',
+        'light-inverse-on-surface': '#F2F1EE',
+        'light-inverse-primary': '#A1D1B4',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#A1D1B4',
+        'dark-on-primary': '#063824',
+        'dark-primary-container': '#2D5A43',
+        'dark-on-primary-container': '#9FCFB2',
+        'dark-secondary': '#FFB4A2',
+        'dark-on-secondary': '#611201',
+        'dark-secondary-container': '#832B15',
+        'dark-on-secondary-container': '#FFA088',
+        'dark-tertiary': '#FAB5B6',
+        'dark-on-tertiary': '#4F2325',
+        'dark-tertiary-container': '#764345',
+        'dark-on-tertiary-container': '#F8B3B5',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121412',
+        'dark-on-background': '#E3E2DF',
+        'dark-surface': '#121412',
+        'dark-surface-dim': '#121412',
+        'dark-surface-bright': '#383938',
+        'dark-surface-container-lowest': '#0D0F0D',
+        'dark-surface-container-low': '#1A1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#292A29',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E3E2DF',
+        'dark-surface-variant': '#414943',
+        'dark-on-surface-variant': '#C0C9C1',
+        'dark-outline': '#8B938C',
+        'dark-outline-variant': '#414943',
+        'dark-inverse-surface': '#E3E2DF',
+        'dark-inverse-on-surface': '#2F312F',
+        'dark-inverse-primary': '#3A674F',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Outfit"', 'sans-serif'],
+        'headline': ['"Outfit"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="min-h-screen bg-light-surface text-light-on-surface font-body flex flex-col">
+
+  <!-- Shared App Shell Header -->
+  <header id="app-header" class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+    <div class="max-w-[1320px] mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-lg">
+      <div class="flex items-center gap-gutter-md">
+        <div class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">calculate</span>
+        </div>
+        <div>
+          <span class="font-headline text-title-lg text-light-on-surface block leading-none" data-design-text-token="title-lg">NumeraDx</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Pediatric Dyscalculia Classifier</span>
+        </div>
+      </div>
+
+      <nav aria-label="Primary navigation" class="flex items-center gap-gutter-sm">
+        <a href="../screening-test/ScreeningTest.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change whitespace-nowrap">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">quiz</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Screening Test</span>
+        </a>
+        <a href="../clinical-classifier/ClinicalClassifier.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change whitespace-nowrap">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">tune</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Classifier Workbench</span>
+        </a>
+        <a href="../clinical-report/ClinicalReport.html" aria-current="page" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded bg-light-primary text-light-on-primary transition-colors duration-state-change whitespace-nowrap">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">description</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Clinical Report</span>
+        </a>
+      </nav>
+
+      <div class="hidden md:flex items-center gap-gutter-xs px-3 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant">
+        <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">science</span>
+        <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">4-Parameter Clinical Engine</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 w-full max-w-[1040px] mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-lg">
+
+    <!-- Report Controls Bar -->
+    <section id="report-toolbar" class="flex flex-wrap items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../clinical-classifier/ClinicalClassifier.html" class="inline-flex items-center gap-gutter-xs px-3 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest hover:bg-light-surface-container-low text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Back to Classifier</span>
+        </a>
+
+        <label class="inline-flex items-center gap-gutter-xs">
+          <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Profile:</span>
+          <select id="profile-selector" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-1.5 font-mono text-mono-sm text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            <option value="saved">Active Workbench Assessment</option>
+            <option value="sub-027">Sample: sub-027 (High Risk)</option>
+            <option value="sub-014">Sample: sub-014 (Borderline)</option>
+            <option value="sub-001">Sample: sub-001 (Low Risk)</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button id="copy-summary-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest hover:bg-light-surface-container-low text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+          <span id="copy-btn-text" class="font-label text-label-md" data-design-text-token="label-md">Copy Report Summary</span>
+        </button>
+        <button id="toggle-sheet-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">article</span>
+          <span id="sheet-btn-text" class="font-label text-label-md" data-design-text-token="label-md">Print-Ready View</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Formal Printable Report Sheet -->
+    <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-xl">
+      <!-- Report Letterhead & Patient Demographics -->
+      <header class="flex flex-col sm:flex-row sm:items-start justify-between gap-gutter-lg pb-gutter-lg border-b border-light-outline-variant">
+        <div>
+          <span class="font-label text-label-sm text-light-primary uppercase tracking-wider" data-design-text-token="label-sm">Pediatric Neurocognitive Screening Report</span>
+          <h1 class="font-headline text-headline-lg text-light-on-surface mt-1" data-design-text-token="headline-lg">Dyscalculia Classification Report</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant mt-1" data-design-text-token="body-md">
+            4-Parameter Quantitative Biomarker &amp; Numeracy Sub-domain Evaluation
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-x-gutter-lg gap-y-1 p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant shrink-0">
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Participant ID</span>
+          <span id="rep-id" class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">sub-014</span>
+
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Child Name</span>
+          <span id="rep-name" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Aarav Mehta</span>
+
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Chronological Age</span>
+          <span id="rep-age" class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">8.5 yrs</span>
+
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Assessment Date</span>
+          <span id="rep-date" class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">2026-12-16</span>
+        </div>
+      </header>
+
+      <!-- Executive Verdict Banner -->
+      <section id="rep-verdict-box" class="p-gutter-lg rounded-md bg-warning-container text-on-warning-container flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+        <div class="flex items-start gap-gutter-md">
+          <span id="rep-verdict-icon" class="material-symbols-outlined text-headline-lg shrink-0" aria-hidden="true">warning</span>
+          <div>
+            <div class="flex items-center gap-gutter-sm">
+              <h2 id="rep-verdict-title" class="font-headline text-headline-md" data-design-text-token="headline-md">At-Risk / Borderline Profile</h2>
+              <span id="rep-risk-pill" class="px-2.5 py-0.5 rounded-full bg-light-surface-container-lowest text-light-on-surface font-label text-label-sm" data-design-text-token="label-sm">BORDERLINE</span>
+            </div>
+            <p id="rep-verdict-action" class="font-body text-body-md mt-1 text-pretty" data-design-text-token="body-md">
+              Provide non-symbolic targeted training and schedule 3-month re-evaluation.
+            </p>
+          </div>
+        </div>
+        <div class="flex flex-col sm:items-end shrink-0">
+          <span class="font-label text-label-sm uppercase tracking-wider" data-design-text-token="label-sm">Composite Risk Score</span>
+          <span id="rep-composite" class="font-mono text-display-lg tabular-nums leading-none mt-1" data-design-text-token="display-lg">0.5155</span>
+        </div>
+      </section>
+
+      <!-- 4-Parameter Quantitative Breakdown Table -->
+      <section class="flex flex-col gap-gutter-md">
+        <div>
+          <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Core Dyscalculia Parameter Breakdown</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+            Composite Score = (Slope_NDE × 0.35) + (R_subitizing × 0.30) + ((1 − NL_Linearity) × 0.20) + (Kinematic_Jitter × 0.15)
+          </p>
+        </div>
+
+        <!-- COMPONENT: table-standard -->
+        <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+              <tr>
+                <th scope="col" class="px-gutter-md py-3"><span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Parameter</span></th>
+                <th scope="col" class="px-gutter-md py-3"><span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Weight</span></th>
+                <th scope="col" class="px-gutter-md py-3"><span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Observed</span></th>
+                <th scope="col" class="px-gutter-md py-3"><span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Contribution</span></th>
+                <th scope="col" class="px-gutter-md py-3"><span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Status</span></th>
+              </tr>
+            </thead>
+            <tbody id="rep-table-body" class="divide-y divide-light-outline-variant">
+              <!-- Populated by script -->
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Visual Benchmark Chart + Number Sense & Recognition -->
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg items-stretch">
+
+        <!-- Left 7 Cols: Inline SVG Benchmark Chart -->
+        <section class="md:col-span-7 p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Risk Profile vs. Clinical Thresholds</h2>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">0.40 Borderline · 0.75 High</span>
+          </div>
+          <svg id="profile-chart" viewBox="0 0 520 220" class="w-full h-auto" role="img" aria-label="Horizontal bar chart comparing parameter risk levels against 0.40 and 0.75 thresholds">
+            <!-- Threshold lines -->
+            <line x1="286" y1="10" x2="286" y2="195" stroke="#B45309" stroke-width="1.5" stroke-dasharray="4 3"></line>
+            <line x1="398" y1="10" x2="398" y2="195" stroke="#BA1A1A" stroke-width="1.5" stroke-dasharray="4 3"></line>
+            <text x="286" y="212" text-anchor="middle" fill="#B45309" font-size="11" font-family="Red Hat Mono, monospace">0.40</text>
+            <text x="398" y="212" text-anchor="middle" fill="#BA1A1A" font-size="11" font-family="Red Hat Mono, monospace">0.75</text>
+            <g id="chart-bars"></g>
+          </svg>
+        </section>
+
+        <!-- Right 5 Cols: Number Sense & Number Recognition -->
+        <section class="md:col-span-5 p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant flex flex-col justify-between gap-gutter-md">
+          <div>
+            <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Numeracy Sub-domain Profile</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant mt-0.5" data-design-text-token="body-sm">
+              Foundational number sense and digit recognition accuracy.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md">
+            <div class="p-3 rounded bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <div>
+                <span class="font-headline text-title-md text-light-on-surface block" data-design-text-token="title-md">Number Sense</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Magnitude comparison</span>
+              </div>
+              <div class="text-right">
+                <span id="rep-ns-val" class="font-mono text-mono-lg text-light-on-surface tabular-nums block" data-design-text-token="mono-lg">62%</span>
+                <span id="rep-ns-status" class="font-label text-label-sm text-warning" data-design-text-token="label-sm">Delayed</span>
+              </div>
+            </div>
+
+            <div class="p-3 rounded bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <div>
+                <span class="font-headline text-title-md text-light-on-surface block" data-design-text-token="title-md">Number Recognition</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Arabic digit fluency</span>
+              </div>
+              <div class="text-right">
+                <span id="rep-nr-val" class="font-mono text-mono-lg text-light-on-surface tabular-nums block" data-design-text-token="mono-lg">76%</span>
+                <span id="rep-nr-status" class="font-label text-label-sm text-success" data-design-text-token="label-sm">Adequate</span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Tailored Clinical Recommendations -->
+      <section class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+        <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Recommended Clinical &amp; Educational Actions</h2>
+        <ul id="rep-recommendations" class="list-disc pl-5 flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface-variant">
+          <!-- Populated by script -->
+        </ul>
+      </section>
+    </article>
+  </main>
+
+  <script>
+    (function () {
+      const SAMPLES = {
+        'sub-001': {
+          id: 'sub-001', name: 'Maya Lin', age: '9.1', date: '2026-12-16',
+          nde: 0.24, sub: 0.22, nl: 0.91, jit: 0.19, nsPct: 88, nrPct: 92
+        },
+        'sub-014': {
+          id: 'sub-014', name: 'Aarav Mehta', age: '8.5', date: '2026-12-16',
+          nde: 0.58, sub: 0.61, nl: 0.72, jit: 0.49, nsPct: 62, nrPct: 76
+        },
+        'sub-027': {
+          id: 'sub-027', name: 'Liam O\'Connor', age: '7.8', date: '2026-12-16',
+          nde: 0.84, sub: 0.82, nl: 0.61, jit: 0.76, nsPct: 38, nrPct: 48
+        }
+      };
+
+      const el = (id) => document.getElementById(id);
+
+      function getTier(val) {
+        if (val >= 0.75) return { label: 'HIGH RISK', cls: 'bg-light-error-container text-light-on-error-container', color: '#BA1A1A' };
+        if (val >= 0.40) return { label: 'BORDERLINE', cls: 'bg-warning-container text-on-warning-container', color: '#B45309' };
+        return { label: 'LOW RISK', cls: 'bg-success-container text-on-success-container', color: '#166534' };
+      }
+
+      function loadData(sourceKey) {
+        let data = SAMPLES['sub-014'];
+        if (sourceKey === 'saved') {
+          try {
+            const raw = localStorage.getItem('numeradx_assessment');
+            if (raw) data = JSON.parse(raw);
+          } catch (e) {}
+        } else if (SAMPLES[sourceKey]) {
+          data = SAMPLES[sourceKey];
+        }
+        renderReport(data);
+      }
+
+      let currentReportText = '';
+
+      function renderReport(d) {
+        const nde = Number(d.nde);
+        const sub = Number(d.sub);
+        const nl = Number(d.nl);
+        const jit = Number(d.jit);
+        const nlRisk = 1.0 - nl;
+        const composite = (nde * 0.35) + (sub * 0.30) + (nlRisk * 0.20) + (jit * 0.15);
+
+        el('rep-id').textContent = d.id;
+        el('rep-name').textContent = d.name;
+        el('rep-age').textContent = d.age + ' yrs';
+        el('rep-date').textContent = d.date;
+        el('rep-composite').textContent = composite.toFixed(4);
+
+        const vbox = el('rep-verdict-box');
+        const vicon = el('rep-verdict-icon');
+        const vtitle = el('rep-verdict-title');
+        const vaction = el('rep-verdict-action');
+        const vpill = el('rep-risk-pill');
+
+        let riskLabel = 'LOW RISK';
+        if (composite >= 0.75) {
+          riskLabel = 'HIGH RISK';
+          vbox.className = 'p-gutter-lg rounded-md bg-light-error-container text-light-on-error-container flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md';
+          vicon.textContent = 'error';
+          vtitle.textContent = 'Dyscalculic — High Risk';
+          vaction.textContent = 'Direct to urgent clinical/neurological intervention & formal diagnostic assessment.';
+        } else if (composite >= 0.40) {
+          riskLabel = 'BORDERLINE';
+          vbox.className = 'p-gutter-lg rounded-md bg-warning-container text-on-warning-container flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md';
+          vicon.textContent = 'warning';
+          vtitle.textContent = 'At-Risk / Borderline Profile';
+          vaction.textContent = 'Provide non-symbolic targeted training and schedule 3-month re-evaluation.';
+        } else {
+          vbox.className = 'p-gutter-lg rounded-md bg-success-container text-on-success-container flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md';
+          vicon.textContent = 'check_circle';
+          vtitle.textContent = 'Non-Dyscalculic — Low Risk';
+          vaction.textContent = 'Routine classroom monitoring; normal accuracy profiles detected.';
+        }
+        vpill.textContent = riskLabel;
+
+        const rows = [
+          { name: 'Slope_NDE (Numerical Distance Effect)', weight: '35%', val: nde.toFixed(4), contrib: (nde * 0.35).toFixed(4), riskVal: nde },
+          { name: 'R_subitizing (Subitizing Discontinuity)', weight: '30%', val: sub.toFixed(4), contrib: (sub * 0.30).toFixed(4), riskVal: sub },
+          { name: 'NL_Linearity (Mental Number Line)', weight: '20% (1−NL)', val: nl.toFixed(4), contrib: (nlRisk * 0.20).toFixed(4), riskVal: nlRisk },
+          { name: 'Kinematic_Jitter (Hesitation Deviations)', weight: '15%', val: jit.toFixed(4), contrib: (jit * 0.15).toFixed(4), riskVal: jit }
+        ];
+
+        const tbody = el('rep-table-body');
+        tbody.innerHTML = rows.map((r) => {
+          const t = getTier(r.riskVal);
+          return `
+            <tr>
+              <td class="px-gutter-md py-3"><span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">${r.name}</span></td>
+              <td class="px-gutter-md py-3"><span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">${r.weight}</span></td>
+              <td class="px-gutter-md py-3"><span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">${r.val}</span></td>
+              <td class="px-gutter-md py-3"><span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">+${r.contrib}</span></td>
+              <td class="px-gutter-md py-3"><span class="inline-flex px-2.5 py-0.5 rounded-full font-label text-label-sm ${t.cls}" data-design-text-token="label-sm">${t.label}</span></td>
+            </tr>
+          `;
+        }).join('');
+
+        // SVG Horizontal Bars
+        const nsDeficit = (100 - Number(d.nsPct)) / 100;
+        const nrDeficit = (100 - Number(d.nrPct)) / 100;
+        const chartItems = [
+          { label: 'Slope_NDE', val: nde },
+          { label: 'R_subitizing', val: sub },
+          { label: '1 - NL_Linearity', val: nlRisk },
+          { label: 'Kinematic_Jitter', val: jit },
+          { label: 'Num. Sense Deficit', val: nsDeficit },
+          { label: 'Num. Recog. Deficit', val: nrDeficit }
+        ];
+
+        const barsGroup = el('chart-bars');
+        barsGroup.innerHTML = chartItems.map((item, idx) => {
+          const y = 18 + idx * 30;
+          const maxW = 320;
+          const barW = Math.max(4, Math.min(maxW, item.val * maxW));
+          const tier = getTier(item.val);
+          return `
+            <text x="150" y="${y + 13}" text-anchor="end" fill="#414943" font-size="12" font-family="Commissioner, sans-serif">${item.label}</text>
+            <rect x="160" y="${y}" width="${maxW}" height="18" rx="4" fill="#E3E2DF" />
+            <rect x="160" y="${y}" width="${barW.toFixed(1)}" height="18" rx="4" fill="${tier.color}" />
+            <text x="490" y="${y + 13}" text-anchor="start" fill="#1A1C1A" font-size="12" font-family="Red Hat Mono, monospace">${item.val.toFixed(2)}</text>
+          `;
+        }).join('');
+
+        el('rep-ns-val').textContent = d.nsPct + '%';
+        el('rep-nr-val').textContent = d.nrPct + '%';
+        const nsStatus = d.nsPct >= 75 ? ['Adequate', 'text-success'] : (d.nsPct >= 50 ? ['Delayed', 'text-warning'] : ['Deficit', 'text-light-error']);
+        const nrStatus = d.nrPct >= 75 ? ['Adequate', 'text-success'] : (d.nrPct >= 50 ? ['Delayed', 'text-warning'] : ['Deficit', 'text-light-error']);
+        el('rep-ns-status').textContent = nsStatus[0];
+        el('rep-ns-status').className = 'font-label text-label-sm ' + nsStatus[1];
+        el('rep-nr-status').textContent = nrStatus[0];
+        el('rep-nr-status').className = 'font-label text-label-sm ' + nrStatus[1];
+
+        const recs = [];
+        if (nde >= 0.40) recs.push('Numerical Distance Effect elevated: Use concrete magnitude comparison games and visual number-line anchors.');
+        if (sub >= 0.40) recs.push('Subitizing Discontinuity elevated: Practice rapid dot-pattern recognition (1–4 items) to strengthen parallel quantity processing.');
+        if (nlRisk >= 0.40) recs.push('Mental Number Line deviation detected: Incorporate linear board games and spatial estimation exercises (0–100 scale).');
+        if (jit >= 0.40) recs.push('Kinematic Jitter elevated: Allow untimed scaffolded practice before introducing fluency speed drills.');
+        if (d.nsPct < 75 || d.nrPct < 75) recs.push('Numeracy Sub-domains: Pair Arabic digit flashcards with physical dot/token sets to reinforce symbol-to-quantity mapping.');
+        if (recs.length === 0) recs.push('All 4 cognitive biomarkers and numeracy sub-domains fall within typical developmental ranges. Continue routine classroom monitoring.');
+
+        el('rep-recommendations').innerHTML = recs.map((r) => `<li data-design-text-token="body-md">${r}</li>`).join('');
+
+        currentReportText = `NumeraDx Clinical Report | ${d.id} (${d.name}, ${d.age} yrs) | Composite Risk: ${composite.toFixed(4)} (${riskLabel}) | Slope_NDE: ${nde.toFixed(4)}, R_subitizing: ${sub.toFixed(4)}, NL_Linearity: ${nl.toFixed(4)}, Kinematic_Jitter: ${jit.toFixed(4)} | Number Sense: ${d.nsPct}%, Number Recognition: ${d.nrPct}%`;
+      }
+
+      el('profile-selector').addEventListener('change', (e) => loadData(e.target.value));
+
+      let sheetOnly = false;
+      el('toggle-sheet-btn').addEventListener('click', () => {
+        sheetOnly = !sheetOnly;
+        el('app-header').hidden = sheetOnly;
+        el('sheet-btn-text').textContent = sheetOnly ? 'Show App Header' : 'Print-Ready View';
+      });
+
+      el('copy-summary-btn').addEventListener('click', () => {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(currentReportText).then(() => {
+            el('copy-btn-text').textContent = 'Copied Summary';
+            setTimeout(() => { el('copy-btn-text').textContent = 'Copy Report Summary'; }, 2000);
+          }).catch(() => {});
+        }
+      });
+
+      loadData('saved');
+    })();
+  </script>
+
+
+</body></html>
